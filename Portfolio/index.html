@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>arushi | Developer Portfolio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>arushi</h1>
+      <p>Roll Number: <strong>2601730222</strong> &middot; Developer Ecosystem Capstone Portfolio</p>
+      <div class="badge-row">
+        <span class="badge">Git &amp; GitHub</span>
+        <span class="badge">Bash &amp; Linux CLI</span>
+        <span class="badge">REST APIs &amp; jq</span>
+        <span class="badge">HTML / CSS</span>
+      </div>
+    </header>
+
+    <section>
+      <h2>Technical Skills</h2>
+      <div class="skills-grid">
+        <div class="skill-box">Linux &amp; Shell Scripting</div>
+        <div class="skill-box">Git Version Control</div>
+        <div class="skill-box">curl &amp; JSON Processing (jq)</div>
+        <div class="skill-box">Responsive Web Basics</div>
+      </div>
+    </section>
+
+    <section>
+      <h2>System Profile Summary</h2>
+      <ul>
+        <li><strong>CPU:</strong> Intel(R) Core(TM) Ultra 7 256V (8 cores)</li>
+        <li><strong>Memory:</strong> 15.47 GB Total RAM</li>
+        <li><strong>Storage:</strong> 476.94 GB SSD</li>
+        <li><strong>Environment:</strong> Windows 11 Home with Git Bash (MINGW64)</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>GitHub &amp; Repository</h2>
+      <p>GitHub Profile: <a href="https://github.com/arushi08ab" target="_blank" rel="noopener">github.com/arushi08ab</a></p>
+      <p>Capstone Repo: <a href="https://github.com/arushi08ab/DeveloperPortfolio" target="_blank" rel="noopener">github.com/arushi08ab/DeveloperPortfolio</a></p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+      <form id="contact-form">
+        <div>
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" required placeholder="Enter your name" />
+        </div>
+        <div>
+          <label for="email">Your Email</label>
+          <input id="email" name="email" type="email" required placeholder="you@example.com" />
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required placeholder="Write your message..."></textarea>
+        </div>
+        <button type="submit">Send Message</button>
+        <div id="form-status"></div>
+      </form>
+    </section>
+  </div>
+
+  <script>
+    const form = document.getElementById("contact-form");
+    const status = document.getElementById("form-status");
+    form.addEventListener("submit", (e) => {
+      e.preventDefault();
+      const sender = document.getElementById("name").value.trim();
+      const email = document.getElementById("email").value.trim();
+      const msg = encodeURIComponent(document.getElementById("message").value.trim());
+      status.textContent = `Thanks, ${sender}! Opening your mail client...`;
+      window.location.href = `mailto:arushie1512@gmail.com?subject=${encodeURIComponent("Portfolio Contact from " + sender)}&body=${msg}%0A%0AFrom: ${encodeURIComponent(email)}`;
+    });
+  </script>
+</body>
+</html>

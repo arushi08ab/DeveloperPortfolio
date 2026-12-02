@@ -1,0 +1,67 @@
+=== ls -la ~ ===
+total 20647
+drwxr-xr-x 1 Asus 197121        0 Dec  2 21:02 ./
+drwxr-xr-x 1 Asus 197121        0 Aug 20 12:40 ../
+drwxr-xr-x 1 Asus 197121        0 Sep  1 14:47 .copilot/
+-rw-r--r-- 1 Asus 197121       57 Dec  2 21:02 .gitconfig
+-rw-r--r-- 1 Asus 197121       34 Dec  2 20:51 .gitignore
+drwxr-xr-x 1 Asus 197121        0 Sep 17 15:23 .idlerc/
+drwxr-xr-x 1 Asus 197121        0 Sep  8 14:53 .ipython/
+drwxr-xr-x 1 Asus 197121        0 Sep  1 14:47 .vscode/
+drwxr-xr-x 1 Asus 197121        0 Sep  1 14:47 .vscode-shared/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:50 API/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 10:54 AppData/
+lrwxrwxrwx 1 Asus 197121       29 Aug 20 10:54 Application Data -> /c/Users/Asus/AppData/Roaming/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 10:54 Contacts/
+lrwxrwxrwx 1 Asus 197121       57 Aug 20 10:54 Cookies -> /c/Users/Asus/AppData/Local/Microsoft/Windows/INetCookies/
+drwxr-xr-x 1 Asus 197121        0 Nov 30 13:12 Desktop/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:58 DeveloperPortfolio/
+drwxr-xr-x 1 Asus 197121        0 Nov 24 15:47 Documents/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 13:41 Downloads/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 10:54 Favorites/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 10:54 Links/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:50 Linux/
+lrwxrwxrwx 1 Asus 197121       27 Aug 20 10:54 Local Settings -> /c/Users/Asus/AppData/Local/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 10:54 Music/
+lrwxrwxrwx 1 Asus 197121       23 Aug 20 10:54 My Documents -> /c/Users/Asus/Documents/
+-rw-r--r-- 1 Asus 197121 13631488 Dec  2 14:21 NTUSER.DAT
+-rw-r--r-- 1 Asus 197121    65536 Aug 20 10:54 NTUSER.DAT{569c319b-49c7-11f1-9b19-80131684a3c2}.TM.blf
+-rw-r--r-- 1 Asus 197121   524288 Aug 20 10:54 NTUSER.DAT{569c319b-49c7-11f1-9b19-80131684a3c2}.TMContainer00000000000000000001.regtrans-ms
+-rw-r--r-- 1 Asus 197121   524288 Aug 20 10:54 NTUSER.DAT{569c319b-49c7-11f1-9b19-80131684a3c2}.TMContainer00000000000000000002.regtrans-ms
+lrwxrwxrwx 1 Asus 197121       65 Aug 20 10:54 NetHood -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Network Shortcuts/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:34 OneDrive/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:50 Portfolio/
+lrwxrwxrwx 1 Asus 197121       65 Aug 20 10:54 PrintHood -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Printer Shortcuts/
+lrwxrwxrwx 1 Asus 197121       54 Aug 20 10:54 Recent -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Recent/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 10:54 Saved Games/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:50 Screenshots/
+drwxr-xr-x 1 Asus 197121        0 Aug 20 12:40 Searches/
+lrwxrwxrwx 1 Asus 197121       54 Aug 20 10:54 SendTo -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/SendTo/
+drwxr-xr-x 1 Asus 197121        0 Dec  2 20:50 ShellScripts/
+lrwxrwxrwx 1 Asus 197121       58 Aug 20 10:54 Start Menu -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Start Menu/
+lrwxrwxrwx 1 Asus 197121       57 Aug 20 10:54 Templates -> /c/Users/Asus/AppData/Roaming/Microsoft/Windows/Templates/
+drwxr-xr-x 1 Asus 197121        0 Aug 31 21:51 Videos/
+drwxr-xr-x 1 Asus 197121        0 Nov 28 21:17 ibisPaint/
+-rw-r--r-- 1 Asus 197121  3276800 Aug 20 10:54 ntuser.dat.LOG1
+-rw-r--r-- 1 Asus 197121  3060736 Aug 20 10:54 ntuser.dat.LOG2
+-rw-r--r-- 1 Asus 197121       20 Aug 20 10:54 ntuser.ini
+
+=== ps aux | head -10 ===
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+      974       1     974      17756  ?         197609 20:42:03 /usr/bin/mintty
+     1176     975    1176       2672  pty0      197609 21:07:02 /usr/bin/ps
+      975     974     975      13632  pty0      197609 20:42:03 /usr/bin/bash
+     1177     975    1176       6212  pty0      197609 21:07:02 /usr/bin/head
+
+=== df -h ===
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git  475G  111G  365G  24% /
+G:                     15G  8.3G  6.8G  56% /g
+
+=== free -h ===
+
+TotalRAM_GB FreeRAM_GB
+----------- ----------
+      15.47       2.26
+
+

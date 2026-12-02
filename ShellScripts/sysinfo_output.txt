@@ -1,0 +1,11 @@
+==================================================
+Name: arushi | Roll No: 2601730222 | Date: Wed Dec  2 21:08:50 IST 2026
+==================================================
+--- CPU Model and Cores ---
+CPU Model: Intel(R) Core(TM) Ultra 7 256V
+CPU Cores: 8
+--- Memory Usage ---
+Total: 15.47 GB | Used: 13.17 GB
+--- Top 3 Processes by CPU ---
+==================================================
+Report generated successfully.
